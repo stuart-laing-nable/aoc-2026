@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres
+    container_name: aoc-psql
+    environment:
+      POSTGRES_USER: aoc-admin
+      POSTGRES_PASSWORD: Password123
+      POSTGRES_DB: aoc
+    ports:
+      - "5332:5432"
+    volumes:
+      - .:/2026
+    restart: unless-stopped
