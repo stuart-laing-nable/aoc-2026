@@ -77,7 +77,7 @@ COPY (
                 array[sl.p2_x, sl.p2_y],
                 array[p3.x_value, p3.y_value],
                 array[p4.x_value, p4.y_value]
-                ]) as points
+            ]) as points
         from straight_lines sl
         join c03_point p3 on p3.point_id not in (sl.p1_id, sl.p2_id)
             and p3.x_value = c03_add_90_d_distance_x(sl.p1_p2_distance, sl.p1_p2_angle, sl.p2_x)
